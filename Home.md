@@ -4,7 +4,7 @@
 
 La configuración de la integración de Assembla como gestor de defectos en Testlink se realiza  siguiendo los siguientes pasos:
 
-1-En la página principal teniendo un proyecto existente seleccionar dar clic sobre la opción Gestión del Gestor de Defectos.
+1-En la página principal teniendo un proyecto existente seleccionado dar clic sobre la opción Gestión del Gestor de Defectos.
 ![](http://69.46.5.164/imagenes_publicas/t01.png)
 2-Dar clic en el botón Crear para agregar un gestor de defectos.
 ![](http://69.46.5.164/imagenes_publicas/t02.png)
