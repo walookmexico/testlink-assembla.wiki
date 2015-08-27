@@ -52,3 +52,19 @@ Para registrar una ejecución de prueba  reportando un defecto en Assembla se de
 ![](http://69.46.5.164/imagenes_publicas/t12.png)
 
 * Dar clic en el botón “Guardar ejecución” para guardar la ejecución de prueba y automáticamente se habrá creado el ticket con los datos ingresados del error en Assembla.
+
+## Generar un ticket en Assembla   desde una ejecución de caso de prueba finalizada
+
+Para generar un ticket en Assembla teniendo una ejecución de caso de prueba finalizada se debe realizar lo siguiente:
+
+1-Seleccionar el caso de prueba y en la columna **Gestión de DEFECTOS** dar clic en el icono para crear defecto (como se muestra en la siguiente imagen) de la ejecución finalizada.
+
+2-Se mostrará en una nueva ventana un formulario para crear un nuevo ticket en Assembla, ingresar los datos del defecto (como se describe en el apartado anterior) y dar clic en el botón **Guardar**.
+
+## Enlazar un ticket existente en Assembla   con una ejecución de caso de prueba finalizada
+
+Para enlazar un ticket existente en Assembla con una ejecución de caso de prueba finalizada debemos realizar lo siguiente:
+
+1-Seleccionar el caso de prueba y en la columna **Gestión de DEFECTOS** dar clic en el icono para enlazar defecto existente (como se muestra en la siguiente imagen) de la ejecución finalizada.
+
+2-Se mostrará en una nueva ventana un formulario para enlazar ticket de Assembla, ingresar el número del ticket, opcionalmente un comentario y dar clic en el botón **Guardar**.
