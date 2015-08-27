@@ -16,9 +16,9 @@ La configuración de la integración de Assembla como gestor de defectos en Test
 ![](http://69.46.5.164/imagenes_publicas/t05.png)
 4.2.Copiar el contenido del ejemplo de configuración y  pegar en el campo Configuración.
 
-4.3.Dentro de las etiquetas "<api_key></api_key>" y "<api_key_secret></api_key_secret>" ingresar las llaves correspondientes y damos clic en Guardar.
+4.3.Dentro de las etiquetas < api_key>< /api_key> y < api_key_secret>< /api_key_secret> ingresar las llaves correspondientes y damos clic en Guardar.
 
-4.4.Dentro de las etiquetas "<Space_id></Space_id>" ingresar el nombre del proyecto en Assembla.
+4.4.Dentro de las etiquetas < Space_id>< /Space_id> ingresar el nombre del proyecto en Assembla.
 ![](http://69.46.5.164/imagenes_publicas/t06.png)
 
 5-En la página principal dar clic en la opción Gestión de Proyectos de Pruebas para configurar el proyecto.
