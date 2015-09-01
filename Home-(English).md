@@ -18,16 +18,16 @@ The following steps will guide you to set up Assembla as an issue tracker in Tes
 
 4.3.Within the tags **\<api_key>\</api_key>** and **\<api_key_secret>\</api_key_secret>**, write the matching keys.
 
-4.4.Dentro de las etiquetas **< Space_id>< /Space_id>** ingresar el nombre del proyecto en Assembla y dar clic en Guardar.
+4.4.Within the tags **\<space_id>\</space_id>** write the name of the project in Assembla. To finish, click Save.
 ![](http://69.46.5.164/imagenes_publicas/t06.png)
 
-5-En la página principal dar clic en la opción **Gestión de Proyectos de Pruebas** para configurar el proyecto.
+5-In the main page, click on **Test Project Management** to set up the project.
 ![](http://69.46.5.164/imagenes_publicas/t07.png)
 
-6-Seleccionar un proyecto de prueba dando clic sobre el nombre.
+6-Select a test project by clicking it's name.
 ![](http://69.46.5.164/imagenes_publicas/t08.png)
 
-7-Se mostrará un formulario con los datos del proyecto, en la sección  **Integración del Gestor de Defectos** activar la opción  (checkbox ) Activo,  seleccionar el gestor de defectos creado en los pasos anteriores (integrado con Assembla) y dar clic sobre el botón “Guardar” para finalizar la configuración.
+7-A form will be displayed with the project's data, in the section **Issue Tracker Integration**, check the option *Active* and select the issue tracker created in the previous steps and click *Save*.
 ![](http://69.46.5.164/imagenes_publicas/t09.png)
 
 ## Registrar una ejecución de prueba reportando un defecto en Assembla
