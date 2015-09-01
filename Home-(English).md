@@ -30,9 +30,9 @@ The following steps will guide you to set up Assembla as an issue tracker in Tes
 7-A form will be displayed with the project's data, in the section **Issue Tracker Integration**, check the option *Active* and select the issue tracker created in the previous steps and click *Save*.
 ![](http://69.46.5.164/imagenes_publicas/t09.png)
 
-## Registrar una ejecución de prueba reportando un defecto en Assembla
+## Save a test execution creating an issue in Assembla
 
-Para registrar una ejecución de prueba  reportando un defecto en Assembla se debe realizar los siguientes pasos:
+To save a test execution creating an issue in Assembla, follow the next steps:
 
 1-En la página principal dar clic sobre la opción **Ejecutar casos de prueba**.
 ![](http://69.46.5.164/imagenes_publicas/t10.png)
