@@ -63,7 +63,7 @@ To create a ticket in Assembla after a test case has been executed and registere
 2-A new window will appear showing the form to create a ticket in Assembla, fill the form with the data for the issue (as described in the previous section) and click *Save*.
 ![](http://69.46.5.164/imagenes_publicas/t14.png)
 
-## Link an existing ticket in Assembla to a registered test case execution.
+## Link an existent ticket in Assembla to a registered test case execution.
 
 
 
