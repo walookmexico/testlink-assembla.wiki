@@ -34,41 +34,43 @@ The following steps will guide you to set up Assembla as an issue tracker in Tes
 
 To save a test execution creating an issue in Assembla, follow the next steps:
 
-1-En la página principal dar clic sobre la opción **Ejecutar casos de prueba**.
+1-In the main page click on **Execute Tests**.
 ![](http://69.46.5.164/imagenes_publicas/t10.png)
 
-2-Seleccionar un caso de prueba y registrar la ejecución (ingresar resultados de los pasos de la prueba). Posterior a los pasos de la prueba se mostrará un formulario para los resultados de la prueba en el cual se debe seleccionar el resultado de prueba  y la duración de la ejecución de prueba. 
+2-Select a test case and register the execution (writing the results of each step). After that, you'll see a form asking for the *Result* and *Execution duration* in minutes.
 ![](http://69.46.5.164/imagenes_publicas/t11.png)
 
-3-Activar  la opción **Crear Defecto** (Se mostrará un formulario para ingresar los datos del ticket a generar en Assembla) y para generar el ticket del defecto en Assembla realizar lo siguiente:
+3-Check the option for **Create Issue** and you'll see a form asking for the ticket's data. Follow the next steps:
 
-* En el campo **“Issue Summary”** ingresar el nombre del ticket a crear.
-* En el campo **“Asignado a”** se puede seleccionar el usuario (de Assembla) a quien se le va a asignar el ticket. 
-* En el campo **“Estimación”** se puede ingresar el tiempo estimado para el ticket en unidades de hora.
-* En el campo **“Hito”** se puede seleccionar algún hito del proyecto.
-* En el campo **“Reportado por”** se puede seleccionar el usuario (de Assembla) de quien reporta el ticket.
-* En la opción **“Archivo”** se puede adjuntar un archivo.
-* En el campo **“Issue Description”** se puede ingresar la descripción del defecto.
+* In the field *Issue Summary*, input the summary for the new ticket.
+* In the field *Assigned to*, enter the user (in Assembla) to whom the ticket will be assigned to.
+* In the field  *Estimate*, you may write the estimate time (in hours) for the duration of the ticket.
+* In the field *Milestone*, select the milestone the ticket will belong to.
+* In the field *Reported by*, select the user (in Assembla) who is reporting the ticket.
+* In the option *File*, you may select a file (image, text file, etc) to attach to the new ticket.
+* In the field *Issue Description* you can write a description of the issue reported.
 ![](http://69.46.5.164/imagenes_publicas/t12.png)
 
-* Dar clic en el botón **“Guardar ejecución”** para guardar la ejecución de prueba y automáticamente se habrá creado el ticket con los datos ingresados del error en Assembla.
+* Click on **Save execution** to save the results and generate the new ticket in Assembla with the specified data.
 
-## Generar un ticket en Assembla   desde una ejecución de caso de prueba finalizada
+## Create a ticket in Assembla from a previously executed test case.
 
-Para generar un ticket en Assembla teniendo una ejecución de caso de prueba finalizada se debe realizar lo siguiente:
+To create a ticket in Assembla after a test case has been executed and registered, follow the next steps:
 
-1-Seleccionar un caso de prueba y en la columna **Gestión de DEFECTOS** dar clic en el icono para crear defecto (como se muestra en la siguiente imagen) de la ejecución finalizada.
+1-Select a test case  and, in the column **BUG management** click the icon to create an Issue (see the picture) for the execution.
 ![](http://69.46.5.164/imagenes_publicas/t13.png)
 
-2-Se mostrará en una nueva ventana un formulario para crear un nuevo ticket en Assembla, ingresar los datos del defecto (como se describe en el apartado anterior) y dar clic en el botón **Guardar**.
+2-A new window will appear showing the form to create a ticket in Assembla, fill the form with the data for the issue (as described in the previous section) and click *Save*.
 ![](http://69.46.5.164/imagenes_publicas/t14.png)
 
-## Enlazar un ticket existente en Assembla   con una ejecución de caso de prueba finalizada
+## Link an existing ticket in Assembla to a registered test case execution.
 
-Para enlazar un ticket existente en Assembla con una ejecución de caso de prueba finalizada debemos realizar lo siguiente:
 
-1-Seleccionar un caso de prueba y en la columna **Gestión de DEFECTOS** dar clic en el icono para enlazar defecto existente (como se muestra en la siguiente imagen) de la ejecución finalizada.
+
+To link an existent ticket in Assembla after a test case has been executed and registered, follow the next steps:
+
+1-Select a test case  and, in the column **BUG management** click the icon to link an existent Issue (see the picture) for the execution.
 ![](http://69.46.5.164/imagenes_publicas/t15.png)
 
-2-Se mostrará en una nueva ventana un formulario para enlazar el ticket de Assembla, ingresar el número del ticket, opcionalmente un comentario y dar clic en el botón **Guardar**.
+2-A new window will display a form to link the ticket from Assembla, select the number of the ticket, you may write a comment, and click *Save*.
 ![](http://69.46.5.164/imagenes_publicas/t16.png)
